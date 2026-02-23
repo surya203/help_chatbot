@@ -1,0 +1,17 @@
+#python cache
+__pycache__/
+
+#streamlit cache
+.streamlit/
+
+#ollama cache
+.ollama/
+
+#ollama model
+models/
+
+#ollama model
+models/
+
+#virtual environment
+ollamabot/
